@@ -1,0 +1,4 @@
+video_id,title,channel_title,category_id,tags,publish_time,trending_date,views,likes,comment_count,description
+vid001,"Amazing Python Tricks! #coding","CodeHub",27,"python|tips|coding","2023-07-10T14:23:00Z","2023-07-12",150000,5600,450,"Learn cool Python tricks."
+vid002,"Bollywood Trailer - Official","MovieMania",1,"trailer|official|bollywood","2023-09-01T10:00:00Z","2023-09-02",2300000,120000,25000,"Big trailer drop."
+vid003,"Top 10 Football Skills","Sportify",17,"football|skills|top10","2024-02-11T18:45:00Z","2024-02-12",980000,32000,4100,"Best football skills."
